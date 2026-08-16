@@ -1,0 +1,22 @@
+"""API routes package — registers all routers."""
+from app.api.routes import (  # noqa: F401
+    auth,
+    users,
+    startups,
+    ai,
+    dashboard,
+    tasks,
+    metrics,
+    health,
+    market,
+    competitors,
+    business,
+    roadmap,
+    opportunities,
+    failure,
+    growth,
+    funding,
+    legal,
+    team,
+    community,
+)
